@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> What everyone knows isn't worth knowing. - Gerard Loeb
+> A consistent soul believes in destiny, a capricious one in chance. - Benjamin Disraeli
 <!-- QUOTE:END -->
 
 ---
