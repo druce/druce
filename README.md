@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> A consistent soul believes in destiny, a capricious one in chance. - Benjamin Disraeli
+> It is not the greatness of a man's means that makes him independent, so much as the smallness of his wants. - William Cobbett
 <!-- QUOTE:END -->
 
 ---
