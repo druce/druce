@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> Only a fool expects to be happy all the time. - Robertson Davies
+> No problem is so big that it can't be ignored. - Homer J. Simpson
 <!-- QUOTE:END -->
 
 ---
