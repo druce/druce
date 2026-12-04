@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> No problem is so big that it can't be ignored. - Homer J. Simpson
+> Education: the inculcation of the incomprehensible into the indifferent by the incompetent. - John Maynard Keynes
 <!-- QUOTE:END -->
 
 ---
