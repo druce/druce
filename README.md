@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> Education: the inculcation of the incomprehensible into the indifferent by the incompetent. - John Maynard Keynes
+> The surest way to corrupt a youth is to instruct him to hold in higher esteem those who think alike than those who think differently. - Friedrich Nietzsche
 <!-- QUOTE:END -->
 
 ---
