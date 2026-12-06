@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> The surest way to corrupt a youth is to instruct him to hold in higher esteem those who think alike than those who think differently. - Friedrich Nietzsche
+> Truth is so precious, it must be attended by a bodyguard of lies. - G. K. Chesterton
 <!-- QUOTE:END -->
 
 ---
