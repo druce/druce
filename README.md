@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> Truth is so precious, it must be attended by a bodyguard of lies. - G. K. Chesterton
+> I'm not a paranoid deranged millionaire. Goddammit, I'm a billionaire. - Howard Hughes
 <!-- QUOTE:END -->
 
 ---
