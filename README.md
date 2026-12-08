@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> I'm not a paranoid deranged millionaire. Goddammit, I'm a billionaire. - Howard Hughes
+> A society that does not recognize that each individual has values of his own which he is entitled to follow can have no respect for the dignity of the individual and cannot really know freedom.  - Friedrich August von Hayek
 <!-- QUOTE:END -->
 
 ---
