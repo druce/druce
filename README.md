@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> A society that does not recognize that each individual has values of his own which he is entitled to follow can have no respect for the dignity of the individual and cannot really know freedom.  - Friedrich August von Hayek
+> What matters in life is not what happens to you but what you remember and how you remember it. - Gabriel Garcia Marquez
 <!-- QUOTE:END -->
 
 ---
