@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> What matters in life is not what happens to you but what you remember and how you remember it. - Gabriel Garcia Marquez
+> Ants are so much like human beings as to be an embarrassment. They farm fungi, raise aphids as livestock, launch armies into war, use chemical sprays to alarm and confuse enemies, capture slaves, engage in child labor, exchange information ceaselessly. They do everything but watch television. - Lewis Thomas
 <!-- QUOTE:END -->
 
 ---
