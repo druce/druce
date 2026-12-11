@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> Ants are so much like human beings as to be an embarrassment. They farm fungi, raise aphids as livestock, launch armies into war, use chemical sprays to alarm and confuse enemies, capture slaves, engage in child labor, exchange information ceaselessly. They do everything but watch television. - Lewis Thomas
+> The right to free speech doesn't come with the right to be taken seriously. - Anonymous
 <!-- QUOTE:END -->
 
 ---
