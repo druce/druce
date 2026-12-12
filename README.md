@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> The right to free speech doesn't come with the right to be taken seriously. - Anonymous
+> Life! Don't talk to me about life - Marvin, the Paranoid Android
 <!-- QUOTE:END -->
 
 ---
