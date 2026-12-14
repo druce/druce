@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> The trouble with the world is that the stupid are cocksure and the intelligent are full of doubt. - Bertrand Russell
+> Your manuscript is both good and original; but the part that is good is not original, and the part that is original is not good. - Samuel Johnson
 <!-- QUOTE:END -->
 
 ---
