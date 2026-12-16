@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> Virtue is its own punishment. - Anonymous
+> Somewhere in the world someone is training when you are not. When you race him, he will win. - Anonymous
 <!-- QUOTE:END -->
 
 ---
