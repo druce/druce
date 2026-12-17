@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> Somewhere in the world someone is training when you are not. When you race him, he will win. - Anonymous
+> The older I grow the more I distrust the familiar doctrine that age brings wisdom.  - H. L. Mencken
 <!-- QUOTE:END -->
 
 ---
