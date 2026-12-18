@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> The older I grow the more I distrust the familiar doctrine that age brings wisdom.  - H. L. Mencken
+> Somebody's boring me. I think it's me. - Dylan Thomas
 <!-- QUOTE:END -->
 
 ---
