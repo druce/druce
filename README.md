@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> Somebody's boring me. I think it's me. - Dylan Thomas
+> I like maxims that don't encourage behavior modification. - Anonymous
 <!-- QUOTE:END -->
 
 ---
