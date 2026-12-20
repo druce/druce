@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> I like maxims that don't encourage behavior modification. - Anonymous
+> Anyone who has the power to make you believe absurdities has the power to make you commit injustices. - Voltaire
 <!-- QUOTE:END -->
 
 ---
