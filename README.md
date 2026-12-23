@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> The lie is the basic building block of good manners. - Quentin Crisp
+> A goal is not always meant to be reached, it often serves simply as something to aim at.  - Bruce Lee
 <!-- QUOTE:END -->
 
 ---
