@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> A goal is not always meant to be reached, it often serves simply as something to aim at.  - Bruce Lee
+> You cannot teach a man anything; you can only help him discover it himself. - Galileo Galilei
 <!-- QUOTE:END -->
 
 ---
