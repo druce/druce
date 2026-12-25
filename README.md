@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> You cannot teach a man anything; you can only help him discover it himself. - Galileo Galilei
+> I came to the conclusion long ago, that all religions were true, and also that all had some error in them, and whilst I hold my own, I should hold others as dear as Hinduism. - Mohandas K. Gandhi
 <!-- QUOTE:END -->
 
 ---
