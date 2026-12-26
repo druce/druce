@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> I came to the conclusion long ago, that all religions were true, and also that all had some error in them, and whilst I hold my own, I should hold others as dear as Hinduism. - Mohandas K. Gandhi
+> Having the courage of one's convictions...is a matter of having the courage for an attack on one's convictions. - Friedrich Nietzsche
 <!-- QUOTE:END -->
 
 ---
