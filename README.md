@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> Having the courage of one's convictions...is a matter of having the courage for an attack on one's convictions. - Friedrich Nietzsche
+> Heard about the dyslexic, agnostic, insomniac? - He lies awake all night wondering if there's a dog. - Anonymous
 <!-- QUOTE:END -->
 
 ---
