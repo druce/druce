@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> Heard about the dyslexic, agnostic, insomniac? - He lies awake all night wondering if there's a dog. - Anonymous
+> I have made more friends for American culture than the State Department. Certainly I have made fewer enemies, but that isn't very difficult. - Arthur Miller
 <!-- QUOTE:END -->
 
 ---
