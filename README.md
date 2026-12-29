@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> I have made more friends for American culture than the State Department. Certainly I have made fewer enemies, but that isn't very difficult. - Arthur Miller
+> It is better to be hated for what you are than to be loved for something you are not. - Andre Gide
 <!-- QUOTE:END -->
 
 ---
