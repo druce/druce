@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> It is better to be hated for what you are than to be loved for something you are not. - Andre Gide
+> Lucky risk takers use hindsight to reinforce their feeling that their gut is very wise. Hindsight also reinforces others' trust in that individual's gut. That's one of the real dangers of leader selection in many organizations: leaders are selected for overconfidence. We associate leadership with decisiveness. That perception of leadership pushes people to make decisions fairly quickly, lest they be seen as dithering and indecisive. - Daniel Kahneman
 <!-- QUOTE:END -->
 
 ---
