@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> Gotham City. Always brings a smile to my face...Decent people shouldn't live here. They'd be happier somewhere else. - The Joker
+> Responsibility is the price of freedom. - Elbert Hubbard
 <!-- QUOTE:END -->
 
 ---
