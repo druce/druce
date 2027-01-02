@@ -65,7 +65,7 @@
 ---
 
 <!-- QUOTE:START -->
-> Responsibility is the price of freedom. - Elbert Hubbard
+> It is not from the benevolence of the butcher, the brewer, or the baker, that we expect our dinner, but from their regard to their own interest. We address ourselves, not to their humanity but to their self-love, and never talk to them of our necessities but of their advantages. - Adam Smith
 <!-- QUOTE:END -->
 
 ---
